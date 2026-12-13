@@ -1,44 +1,67 @@
-<h1 align="left">Yo Wassup Guys 👋, Welcome !</h1>
+<div align="center">
 
-###
-###
-<p align="left">I'm Walid</p>
-<h3 align="left">An ardent AI enthusiast and front-end developer from Morocco</h3>
+# Hi, I'm Walid
 
-###
+**Aerospace Engineering · Prognostics & Health Management (PHM) · Model-Based Design (MBD) · Embedded Robotics**
 
-<p align="left">✨ Creating elegant code and occasional chaos . 🛠️💥<br>📚 I'm currently learning advanced React patterns and diving into TensorFlow for AI development. 🧠💡<br>🎯 Goals: To contribute to open source projects that make a difference, and to master full-stack development. 🌐🚀<br>🎲 Fun fact: I can solve a Rubik's cube in under a minute - maybe I'll create an AI to do it faster! 🤖⏱️</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-walid--aero.tech-0B3D91?style=for-the-badge&logo=vercel&logoColor=white)](https://walid-aero.tech)
+[![GitHub](https://img.shields.io/badge/GitHub-walidbninho-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/walidbninho)
+[![Location](https://img.shields.io/badge/Location-Morocco-006233?style=for-the-badge)](#)
 
-###
-
-<h2 align="left">I code with</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
 </div>
 
-###
+---
+
+### About Me
+
+Aerospace engineering student & builder focused on turning physical systems modeling, reliability engineering, and explainable machine learning into reproducible, well-tested engineering software.
+
+- **Predictive Maintenance & Reliability (PHM):** Remaining Useful Life (RUL) estimation, Weibull survival analysis, and leakage-free time-series pipelines in Python (`NumPy`, `Pandas`, `Scikit-Learn`, `SciPy`).
+- **Flight Control & Model-Based Design (MBD):** 6-DOF drone autopilot architecture, control law tuning, and Stateflow mission logic in `MATLAB / Simulink`.
+- **Embedded Robotics:** Quadruped locomotion, inverse kinematics, and real-time telemetry on `ESP32` / `C++`.
+
+---
+
+### Featured Engineering Projects
+
+#### 1. [Turbofan Predictive Maintenance & Reliability Engineering (NASA C-MAPSS)](https://github.com/walidbninho/turbofan-predictive-maintenance)
+
+End-to-end aerospace PHM pipeline built on pure scientific Python (zero deep learning) with strict `GroupKFold(unit_id)` anti-leakage validation, 2-parameter Weibull reliability (complete & right-censored), quantile prediction intervals, FD001–FD004 multi-regime benchmarking, and maintenance cost optimization.
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=walidbninho&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=walidbninho&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=walidbninho&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+  <a href="https://github.com/walidbninho/turbofan-predictive-maintenance">
+    <img src="https://raw.githubusercontent.com/walidbninho/turbofan-predictive-maintenance/main/assets/animations/03_engine_rul_tracking.gif" alt="Live Engine RUL Tracking Dashboard" width="760" />
+  </a>
 </div>
 
-###
+| Metric (NASA C-MAPSS FD001) | Result |
+| :--- | :--- |
+| **Best Model (`Ridge`, `alpha=0.863`, 159 causal features)** | Test RMSE **15.19** cycles (**13.93** capped) · $R^2 = 0.866$ · NASA PHM08 Score **323.7** |
+| **95% Quantile Prediction Intervals** | **91.0%** empirical coverage (capped) · mean width `57.6` cycles |
+| **Weibull Reliability (2-param MLE, `floc=0`)** | $\beta = 4.41$ (wear-out regime) · $B_{10} = 135.1$ · $\text{MTTF} = 205.1$ cycles |
+| **Maintenance Cost Optimization (5x AOG ratio)** | Optimal alert $T^* = 34$ cycles · **-73.4%** fleet cost vs. reactive maintenance |
+| **Engineering Quality** | 69 automated tests (`pytest`) · 11 publication plots · 4 animated GIFs · executed walkthrough notebook · Streamlit cockpit |
+
+#### 2. Drone Autopilot Design & Simulation (MBD — MATLAB / Simulink) *(Publishing Soon)*
+- 6-DOF nonlinear dynamics, Stateflow mission state machine, PID/LQR flight controller tuning, and automated verification reports.
+
+#### 3. Sesame Quadruped Robot (ESP32 / C++ / CAD) *(Publishing Soon)*
+- 12-DOF quadruped robot powered by `ESP32` + `PCA9685`, inverse kinematics gait engine, OLED telemetry, and mechanical CAD/BOM documentation.
+
+---
+
+### Engineering Stack
+
+<div align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/MATLAB%20%2F%20Simulink-0076A8?style=flat-square" alt="MATLAB / Simulink" />
+  <img src="https://img.shields.io/badge/C%20%2F%20C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C/C++" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/React%20%2F%20Next.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React / Next.js" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</div>
