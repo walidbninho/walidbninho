@@ -42,8 +42,23 @@ End-to-end aerospace PHM pipeline built on pure scientific Python (zero deep lea
 | **Maintenance Cost Optimization (5x AOG ratio)** | Optimal alert $T^* = 34$ cycles · **-73.4%** fleet cost vs. reactive maintenance |
 | **Engineering Quality** | 69 automated tests (`pytest`) · 11 publication plots · 4 animated GIFs · executed walkthrough notebook · Streamlit cockpit |
 
-#### 2. Drone Autopilot Design & Simulation (MBD — MATLAB / Simulink) *(Publishing Soon)*
-- 6-DOF nonlinear dynamics, Stateflow mission state machine, PID/LQR flight controller tuning, and automated verification reports.
+#### 2. [Autonomous Quadrotor Autopilot — Model-Based Design (F450, MATLAB / Simulink)](https://github.com/walidbninho/drone-autopilot-mbd)
+
+End-to-end 6-DOF quadrotor GNC autopilot built in `MATLAB / Simulink R2022b` following aerospace V-Cycle Model-Based Design: formal Simulink Project (`DroneAutopilot_MBD.prj`), unified Data Dictionary (`DroneParams.sldd`), 5 modular Model References, 7-state Stateflow mission supervisor, 3D outer-loop guidance (Waypoints, Line-of-Sight Corridor, Dynamic Figure-8) under MIL-F-8785C Dryden Wind Turbulence (`5 m/s`), and one-command headless V&V (`run_all.m`).
+
+<div align="center">
+  <a href="https://github.com/walidbninho/drone-autopilot-mbd">
+    <img src="https://raw.githubusercontent.com/walidbninho/drone-autopilot-mbd/main/assets/animations/01_3d_line_tracking_mission.gif" alt="3D Line Tracking Mission Simulation Under Dryden Wind" width="760" />
+  </a>
+</div>
+
+| Metric (MIL-F-8785C Dryden `5 m/s`) | Result |
+| :--- | :--- |
+| **Mode 1 — 3D Waypoints (`[0,0,5] -> [0,12,6]`)** | Final 3D error **0.016 m** (`< 0.25 m`) · Peak tilt `26.4°` |
+| **Mode 2 — 3D LOS Corridor (Carrot-Chasing)** | Cross-Track RMSE **0.288 m** (`< 0.35 m`) · Final error **0.031 m** |
+| **Mode 3 — Dynamic 3D Figure-8 (5–9 m Alt)** | 3D Tracking RMSE **0.301 m** (`< 0.50 m`) · Peak tilt `26.6°` |
+| **Flight Envelope & MBD Integrity** | `|Roll, Pitch| < 35°` across all modes · `Dirty = 0` (native `logsout`) |
+| **Engineering Quality** | **10 / 10 PASS** automated V&V (`run_all.m`) · 6 Simulink schematics · 4 plots · 2 looping 3D GIFs · `uavScenario` F450 scene |
 
 #### 3. Sesame Quadruped Robot (ESP32 / C++ / CAD) *(Publishing Soon)*
 - 12-DOF quadruped robot powered by `ESP32` + `PCA9685`, inverse kinematics gait engine, OLED telemetry, and mechanical CAD/BOM documentation.
