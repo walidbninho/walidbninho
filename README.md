@@ -2,7 +2,7 @@
 
 # Hi, I'm Walid
 
-**Aerospace Engineering · Prognostics & Health Management (PHM) · Model-Based Design (MBD) · Embedded Robotics**
+**Aeronautical Engineering · Prognostics & Health Management (PHM) · Model-Based Design (MBD) · Embedded Robotics**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-walid--aero.tech-0B3D91?style=for-the-badge&logo=vercel&logoColor=white)](https://walid-aero.tech)
 [![GitHub](https://img.shields.io/badge/GitHub-walidbninho-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/walidbninho)
